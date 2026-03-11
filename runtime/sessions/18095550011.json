@@ -1,0 +1,16 @@
+{
+  "stage": "awaiting_confirmation",
+  "source": "chat",
+  "channel": "WHATSAPP_META",
+  "updated_at": "2026-03-10T08:42:11.682929+00:00",
+  "pickup_text": "Villa Olga",
+  "dropoff_text": "Pekín",
+  "price": 220,
+  "pickup_zone": "NORTE",
+  "dropoff_zone": "SUR",
+  "pickup_code": "12501010103100",
+  "dropoff_code": "12501010102900",
+  "route_type": "OWN_NETWORK",
+  "fee_platform_pct": 20.0,
+  "cod_total": 0
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "fecha_snapshot": "2026-03-10T08:42:34.375642+00:00",
+    "cliente_id": "CLIENTE-DEMO",
+    "sku": "SKU-DEMO-001",
+    "hub_id": "HUB-SCL-01",
+    "location_id": "HUB-SCL-01-ALM-A-01-01",
+    "zona": "ALM",
+    "cantidad_en_stock": 2.0,
+    "volumen_unitario_m3": 0.009,
+    "volumen_total_m3": 0.018,
+    "modelo_cobro": "m3",
+    "racks_contratados": 0.0,
+    "estado_stock": "ACTIVO",
+    "observacion": "ingreso prueba"
+  }
+]

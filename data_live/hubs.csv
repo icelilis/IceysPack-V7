@@ -1,0 +1,2 @@
+hub_id,nombre,ciudad,direccion,whatsapp,activo,tipo_hub,zona_operativa,capacidad_m3,ocupacion_actual_m3,responsable,nivel_seguridad,qr_hub,notas
+HUB-SCL-01,Hub Principal Santiago,SANTIAGO,Pendiente confirmar dirección final,+1 809 XXX XXXX,SI,principal,CORE,60,0,Pendiente,MEDIA,HUB|HUB-SCL-01,"Hub piloto para almacenamiento, picking y salida última milla."

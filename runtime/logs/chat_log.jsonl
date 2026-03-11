@@ -1,0 +1,3 @@
+{"timestamp": "2026-03-10T08:41:13.429725+00:00", "phone": "18095550123", "role": "user", "message": "hola", "channel": "TEST", "order_id": "", "attachment_url": "", "metadata": {"channel": "TEST"}}
+{"timestamp": "2026-03-10T08:42:08.997472+00:00", "phone": "18095550011", "role": "user", "message": "hola", "channel": "API_INBOUND", "order_id": "", "attachment_url": "", "metadata": {}}
+{"timestamp": "2026-03-10T08:42:10.861998+00:00", "phone": "18095550011", "role": "user", "message": "villa olga a pekin", "channel": "API_INBOUND", "order_id": "", "attachment_url": "", "metadata": {}}

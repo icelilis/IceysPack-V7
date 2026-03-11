@@ -1,0 +1,29 @@
+[
+  {
+    "fecha": "2026-03-10T08:42:41.286822+00:00",
+    "solicitud_id": "SOL-20260310-6794",
+    "cliente_nombre": "Cliente Carga",
+    "telefono": "8095554444",
+    "origen_ciudad": "Santiago",
+    "origen_sector": "Reparto Imperial",
+    "origen_subsector": "",
+    "destino_ciudad": "Santiago",
+    "destino_sector": "Centro",
+    "destino_subsector": "",
+    "tipo_servicio": "mudanza",
+    "tipo_carga": "muebles",
+    "peso_estimado_kg": 0,
+    "volumen_estimado_m3": 0,
+    "tipo_camion_sugerido": "camion_cerrado",
+    "ayudantes_requeridos": 2,
+    "piso_origen": 0,
+    "piso_destino": 0,
+    "horas_espera": 0,
+    "descripcion": "Mudanza de prueba",
+    "estado_solicitud": "NUEVA",
+    "canal": "web",
+    "notas": "",
+    "origen_direccion": "",
+    "destino_direccion": ""
+  }
+]

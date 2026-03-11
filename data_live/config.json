@@ -1,0 +1,35 @@
+{
+  "business": {
+    "company_name": "Iceys Pack",
+    "agent_name": "Iceys Pack",
+    "contact_email": "operaciones@iceyspack.com",
+    "support_whatsapp": "+18090000000"
+  },
+  "defaults": {
+    "city": "SANTIAGO",
+    "fallback_price": 150
+  },
+  "pricing": {
+    "fee_plataforma_pct": 20.0
+  },
+  "channels": {
+    "website_enabled": true,
+    "whatsapp_meta_enabled": true,
+    "instagram_enabled": false
+  },
+  "public": {
+    "tracking_enabled": true,
+    "coverage_api_enabled": true,
+    "public_quote_enabled": false,
+    "website_source_name": "website",
+    "structured_address_required": true,
+    "sector_validation_enabled": true,
+    "hub_qr_tracking_enabled": true,
+    "hub_storage_enabled": true,
+    "storage_enabled": true,
+    "storage_quote_enabled": false
+  },
+  "operations": {
+    "workbook_name": "IceysPack_Operaciones_Santiago_PRO.xlsx"
+  }
+}

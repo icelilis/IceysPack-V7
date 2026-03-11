@@ -1,0 +1,29 @@
+[
+  {
+    "fecha": "2026-03-10T08:42:43.066685+00:00",
+    "cotizacion_id": "COT-20260310-192333",
+    "solicitud_id": "SOL-20260310-6794",
+    "ok": true,
+    "message": "Cotización estimada generada.",
+    "estado_cotizacion": "ESTIMADA",
+    "tarifa_id": "",
+    "tipo_servicio": "carga_pesada",
+    "tipo_camion": "camion_cerrado",
+    "origen_ciudad": "Santiago",
+    "destino_ciudad": "Santiago",
+    "km_estimados": 8.0,
+    "ayudantes": 2,
+    "base_RD$": 0.0,
+    "tarifa_km_RD$": 0.0,
+    "subtotal_km_RD$": 0.0,
+    "piso_origen": 1,
+    "piso_destino": 2,
+    "fee_pisos_RD$": 0.0,
+    "horas_espera": 1.0,
+    "fee_espera_RD$": 0.0,
+    "fee_ayudantes_RD$": 0.0,
+    "minimo_RD$": 0.0,
+    "total_estimado_RD$": 0.0,
+    "observacion": ""
+  }
+]

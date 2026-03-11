@@ -1,0 +1,23 @@
+[
+  {
+    "fecha": "2026-03-10T08:42:43.851761+00:00",
+    "orden_carga_id": "OCG-20260310-815765",
+    "cotizacion_id": "COT-20260310-192333",
+    "solicitud_id": "SOL-20260310-6794",
+    "cliente_nombre": "",
+    "telefono": "",
+    "tipo_servicio": "carga_pesada",
+    "tipo_camion": "camion_cerrado",
+    "transportista_carga_id": "TRC-DEMO-001",
+    "camion_id": "CAM-DEMO-001",
+    "origen_ciudad": "Santiago",
+    "destino_ciudad": "Santiago",
+    "direccion_origen": "Calle 1",
+    "direccion_destino": "Calle 2",
+    "ayudantes": 2,
+    "total_pactado_RD$": 0,
+    "estado_orden_carga": "ASIGNADA",
+    "fecha_programada": "2026-03-09",
+    "observacion": "Programar temprano"
+  }
+]
